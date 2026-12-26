@@ -9,6 +9,10 @@
 5. Service worker : ne supprime que ses propres anciens caches, car tous les jeux partagent la même adresse GitHub Pages.
 6. Tests passés : moteur (tous effectifs et options ; niveau Fort avec les options de base), parcours solo dans Chrome en 390 × 760, parcours en ligne à deux appareils et un plateau avec faux serveur, coupure réseau comprise.
 
+## 2026-12-26 — 2 : plus de zoom au double appui
+
+- Correction : un double appui zoomait l’écran sur iPhone. `touch-action: manipulation` posé sur tous les éléments, et garde sur `touchend` (le second appui est rejoué en clic).
+
 ## À faire
 
 - Activer GitHub Pages (branche `main`, dossier racine).

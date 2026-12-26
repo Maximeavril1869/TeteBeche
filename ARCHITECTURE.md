@@ -37,3 +37,7 @@ Chaque coup est une action rejouable. L'écriture est refusée si la version dis
 ## Identité visuelle
 
 Mode sombre uniquement. Fond #0F1220, cartes #1A1F33, texte #EDF1FF, accent #8FB4FF. Haut d'écran : réglage de Plan du jour (zone sûre sur `#app`, 20 px au-dessus du titre).
+
+## Tactile
+
+Pas de zoom au double appui : style et garde dans le `<head>` de chaque page.

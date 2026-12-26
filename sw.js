@@ -1,5 +1,5 @@
 /* Service worker : met l'application en cache pour jouer hors ligne. */
-var VERSION = '1';      // identique à APP_VERSION dans index.html
+var VERSION = '2';      // identique à APP_VERSION dans index.html
 var CACHE = 'tetebeche-v' + VERSION;
 var FILES = ['./', './index.html', './manifest.webmanifest', './icons/icon-192.png', './icons/icon-512.png', './icons/apple-touch-icon.png'].concat(['outils.js', 'jeu.js', 'vue.js', 'en-ligne.js', 'noyau.js', 'noyau.css'].map(function (f) { return './' + f + '?v=' + VERSION; }));
 
